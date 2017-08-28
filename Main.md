@@ -4,5 +4,6 @@
 2.	Any live cell with two or three live neighbours lives on to the next generation.
 3.	Any live cell with more than three live neighbours dies, as if by overpopulation.
 4.	Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
+
 These rules are applied to each cell simultaneously for some period of time (tick) and as result at each step we receive new generation of cells.
 
